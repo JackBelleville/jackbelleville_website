@@ -57,6 +57,17 @@ const PROJECTS = [
     ],
     hasDemo: false,
   },
+  {
+    id: 'madeline-method',
+    name: 'The Madeline Method',
+    label: 'detected: client_site · conf 0.98',
+    stack: ['Squarespace', 'Web Design', 'Freelance'],
+    summary:
+      'Client website for a home renovation business, built solo as a freelance web developer from Sep to Dec 2026. Worked from the client’s specifications through weekly meetings and feedback rounds.',
+    detail: 'Also contributed to design decisions, including reworking the logo.',
+    links: [{ href: 'https://www.themadelinemethod.com/', text: 'Visit site' }],
+    hasDemo: false,
+  },
 ]
 
 const EXPERIENCE = [
@@ -122,17 +133,16 @@ function TopBar() {
 function Hero() {
   return (
     <section className="hero">
-      <p className="eyebrow">Columbia, Missouri · University of Missouri, CS ’28</p>
+      <p className="eyebrow">St. Louis, Missouri · University of Missouri, CS ’28</p>
       <h1 className="hero-name">
         <Reticle label="person · belleville_jack · conf 1.00">Jack Belleville</Reticle>
       </h1>
       <p className="hero-line">
         Full-stack software engineer building AI-integrated applications. Founding engineer at
-        Tonetta.ai and computer vision research fellow at Mizzou’s MAVI lab.
+        Tonetta.ai and computer vision research fellow at Mizzou’s MAVI lab. Incoming SWE at Garmin, Summer 2027.
       </p>
       <p className="hero-status">
-        <span className="status-dot" aria-hidden="true" /> Open to off-season and Summer 2027 software engineering
-        internships
+        <span className="status-dot" aria-hidden="true" /> Open to off-season software engineering internships
       </p>
     </section>
   )
