@@ -7,6 +7,18 @@ const LINKS = {
 
 const PROJECTS = [
   {
+    id: 'riddlebridge',
+    name: 'Riddlebridge',
+    label: 'detected: daily_game · conf 0.97',
+    stack: ['React', 'TypeScript', 'Vite', 'Vitest', 'Vercel'],
+    summary:
+      'A daily riddle game with five new riddles every day and a score you can share with your friends. Guesses are normalized for formatting differences. Vitest checks the riddle bank to make sure no riddle reuses an answer or gives its answer away in its own text.',
+    detail:
+      'My friends and I like to play Krillion and other Wordle-style games, so I made one of my own!',
+    links: [{ href: 'https://riddlebridge.com', text: 'Play today’s Riddlebridge' }],
+    hasDemo: false,
+  },
+  {
     id: 'pokemon-card-scanner',
     name: 'Pokémon Card Scanner',
     label: 'detected: card_scanner · conf 0.98',
